@@ -1,0 +1,17 @@
+# Peticiones a la API de Riot
+requests
+# Leer la clave de la API desde el archivo .env
+python-dotenv
+# Tratamiento de datos
+numpy
+pandas
+# Modelos clásicos y métricas
+scikit-learn
+# Red neuronal
+torch
+# Gráficos
+matplotlib
+seaborn
+# Para abrir el notebook de EDA
+notebook
+ipykernel

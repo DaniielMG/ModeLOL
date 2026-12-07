@@ -1,0 +1,51 @@
+# ==========================================================
+# .gitignore - Lo que NO se sube a GitHub
+# ==========================================================
+
+# ---- Secretos (NUNCA se suben) ----
+# Clave de la API de Riot. La plantilla .env.example sí se sube.
+.env
+.env.*
+!.env.example
+Development api key.pdf
+
+# ---- Detalles irrelevantes de la API ----
+Class test.pdf
+
+# ---- Entornos virtuales de Python ----
+.venv/
+venv/
+env/
+
+# ---- Archivos temporales de Python y Jupyter ----
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# ---- Datos crudos de la API ----
+# Pesan mucho (cientos de MB) y contienen PUUID sin anonimizar.
+# Se regeneran ejecutando scripts/01_recolectar.py con una clave propia.
+data/raw/*
+!data/raw/.gitkeep
+
+# ---- Logs de ejecución ----
+*.log
+outputs/log_*.txt
+
+# ---- Modelos entrenados (pesados y regenerables con 04_modelos.py) ----
+*.pt
+*.pth
+*.joblib
+*.pkl
+
+# ---- Configuración del editor / IDE ----
+.vscode/
+.idea/
+
+# ---- Archivos del sistema operativo ----
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# ---- Archivos temporales de Office (al tener abierta la memoria o la presentación) ----
+~$*
