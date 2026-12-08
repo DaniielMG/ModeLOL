@@ -1,0 +1,9 @@
+escenario,modelo,MAE,RMSE,R2,CV5_MAE,CV5_R2
+A. Antes de la partida,Regresion Lineal,1.8581,3.2594,-0.0203,1.950 ± 0.046,-0.001 ± 0.010
+A. Antes de la partida,Random Forest,1.8452,3.2706,-0.0273,1.954 ± 0.050,-0.016 ± 0.007
+A. Antes de la partida,Gradient Boosting,1.8413,3.2618,-0.0218,1.952 ± 0.052,-0.012 ± 0.008
+A. Antes de la partida,Red Neuronal (PyTorch),1.8836,3.286,-0.037,-,-
+B. Minuto 10,Regresion Lineal,1.6144,2.9201,0.181,1.718 ± 0.033,0.196 ± 0.006
+B. Minuto 10,Random Forest,1.629,2.9448,0.1672,1.737 ± 0.023,0.180 ± 0.019
+B. Minuto 10,Gradient Boosting,1.6036,2.9027,0.1908,1.715 ± 0.027,0.197 ± 0.010
+B. Minuto 10,Red Neuronal (PyTorch),1.656,2.9167,0.183,-,-

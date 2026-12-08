@@ -1,17 +1,17 @@
 # Peticiones a la API de Riot
-requests
+requests==2.34.2
 # Leer la clave de la API desde el archivo .env
-python-dotenv
+python-dotenv==1.2.4
 # Tratamiento de datos
-numpy
-pandas
+numpy==2.4.6
+pandas==3.1.2
 # Modelos clásicos y métricas
-scikit-learn
+scikit-learn==1.9.1
 # Red neuronal
-torch
+torch==2.15.0
 # Gráficos
-matplotlib
-seaborn
+matplotlib==3.11.2
+seaborn==0.13.2
 # Para abrir el notebook de EDA
-notebook
-ipykernel
+notebook==7.6.6
+ipykernel==7.4.0

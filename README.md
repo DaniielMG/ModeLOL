@@ -118,8 +118,7 @@ Para evaluar los modelos me fijo en el MAE, el RMSE y el R², siempre con valida
 ├── notebooks/          # Análisis exploratorio
 ├── outputs/            # Gráficos, tablas de resultados y logs
 ├── .env.example        # Plantilla para poner la clave de la API
-├── requirements.txt    # Librerías necesarias
-├── requirements-lock.txt  # Versiones exactas que he usado
+├── requirements.txt    # Librerías y versiones exactas usadas
 └── README.md
 ```
 
@@ -163,7 +162,7 @@ Si solo quieres reproducir los modelos, no necesitas clave: con el dataset de `d
 ## Reproducibilidad
 
 - He fijado la semilla aleatoria (42) en todo lo que tiene azar: la elección de jugadores, la separación entre entrenamiento y test y los propios modelos.
-- Las versiones exactas de las librerías están en `requirements-lock.txt`.
+- Las versiones exactas de las librerías están fijadas en `requirements.txt`.
 - La red neuronal la entreno en CPU para que dé los mismos resultados en cualquier ordenador.
 
 Lo que no se puede repetir exactamente es la descarga. La API siempre devuelve las partidas más recientes, así que si alguien vuelve a ejecutar `01_recolectar.py` obtendrá partidas distintas. Por eso entrego también el dataset con el que he trabajado.
@@ -172,12 +171,21 @@ Lo que no se puede repetir exactamente es la descarga. La API siempre devuelve l
 
 - [x] Estructura del proyecto y entorno
 - [x] Script de recolección
-- [ ] Recolección completa (unas 1.400 partidas)
-- [ ] Construcción del dataset
-- [ ] Análisis exploratorio
-- [ ] Preprocesamiento y modelos
-- [ ] Evaluación y análisis de errores
+- [x] Recolección completa (1.255 partidas válidas de EUW1, parche 16.23)
+- [x] Construcción del dataset (11.829 filas anonimizadas en `data/processed/dataset_kda.csv`)
+- [x] Análisis exploratorio (`notebooks/03_eda.ipynb`)
+- [x] Preprocesamiento y modelos (`scripts/04_modelos.py`)
+- [x] Evaluación y análisis de errores (`outputs/resultados_modelos.csv`)
 - [ ] Memoria y presentación
+
+## Resultados resumidos
+
+| Escenario | Mejor modelo | MAE | RMSE | R² (Test) |
+|---|---|---:|---:|---:|
+| Antes de la partida | Gradient Boosting | 1,841 | 3,262 | -0,022 |
+| Minuto 10 | Gradient Boosting | 1,604 | 2,903 | 0,191 |
+
+Sin información de lo que ocurre dentro de la partida el KDA es prácticamente impredecible (`R² ≈ 0`). Con las estadísticas del minuto 10, Gradient Boosting explica alrededor del 19 % de la varianza (`R² = 0,191`, `0,197 ± 0,010` en validación cruzada de 5 pliegues).
 
 Fecha de entrega: 10 de enero de 2027.
 

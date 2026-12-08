@@ -126,7 +126,7 @@ def obtener_semillas():
     for tier in TIERS:
         for division in DIVISIONES:
             url = f"{URL_PLATAFORMA}/lol/league/v4/entries/{COLA}/{tier}/{division}"
-            jugadores = pedir(url, params={"page": 1}) or []  # una página ~ 205 jugadores
+            jugadores = pedir(url, params={"page": 1}) or []  # una página ~ E jugadores
             print(f"  {tier} {division}: {len(jugadores)} jugadores")
             for jugador in jugadores:
                 filas.append({"puuid": jugador["puuid"], "tier": tier, "division": division})
