@@ -176,7 +176,7 @@ Lo que no se puede repetir exactamente es la descarga. La API siempre devuelve l
 - [x] Análisis exploratorio (`notebooks/03_eda.ipynb`)
 - [x] Preprocesamiento y modelos (`scripts/04_modelos.py`)
 - [x] Evaluación y análisis de errores (`outputs/resultados_modelos.csv`)
-- [ ] Memoria y presentación
+- [x] Memoria y presentación
 
 ## Resultados resumidos
 

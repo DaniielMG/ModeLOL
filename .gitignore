@@ -49,3 +49,6 @@ desktop.ini
 
 # ---- Archivos temporales de Office (al tener abierta la memoria o la presentación) ----
 ~$*
+
+# ---- Memoria en LaTeX y PDF generado ----
+memoria/
